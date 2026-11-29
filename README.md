@@ -378,6 +378,10 @@ Provider documentation:
 - [Anthropic Messages API](https://docs.claude.com/en/api/messages)
 - [Anthropic API keys](https://console.anthropic.com/settings/keys)
 
+## Community
+
+Join [CTRL + ALT + AI](https://discord.gg/jkpZJfQGYP), a free Discord community to share prompts, compare AI tools, and learn from real experiments with agents and automation.
+
 ## Documentation
 
 See [USER_GUIDE.md](USER_GUIDE.md).
