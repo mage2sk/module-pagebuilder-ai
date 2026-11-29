@@ -368,7 +368,7 @@ Remove these by hand if you no longer need them, but check first whether another
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-pagebuilder-ai.html](https://kishansavaliya.com/magento-2-pagebuilder-ai.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - GitHub issues: [github.com/mage2sk/module-pagebuilder-ai/issues](https://github.com/mage2sk/module-pagebuilder-ai/issues)
 
